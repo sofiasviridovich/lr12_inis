@@ -43,7 +43,7 @@ const products: Product[] = [
     imageUrl: "/images/product4.png",
     rating: 4,
     description: "Создание адаптивных интерфейсов на HTML и CSS.",
-    stock: 0,
+    stock: 1,
   },
 ];
 
@@ -56,12 +56,6 @@ export function getProductById(id: number): Product | undefined {
   return product ? { ...product } : undefined;
 }
 
-export function formatStock(stock: number): string {
-  if (stock <= 0) {
-    return "Нет в наличии";
-  }
-  if (stock < 5) {
-    return `Осталось ${stock} шт.`;
-  }
-  return `В наличии: ${stock} шт.`;
+export function formatStock(_stock?: number): string {
+  return "В наличии";
 }

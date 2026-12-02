@@ -17,6 +17,12 @@ const eslintConfig = [
     },
   },
   {
+    files: ["server/**/*.js", "lib/sanitizeText.js"],
+    rules: {
+      "@typescript-eslint/no-require-imports": "off",
+    },
+  },
+  {
     ignores: [
       "node_modules/**",
       ".next/**",
